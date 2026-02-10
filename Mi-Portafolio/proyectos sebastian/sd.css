@@ -1,0 +1,12 @@
+*{
+    margin: 0%;
+    padding: 20px;
+    border: 0ch;
+    height: auto;
+}
+body{
+    display: block;
+    max-width: 0%;
+    color: blanchedalmond;
+    visibility: hidden;
+}
